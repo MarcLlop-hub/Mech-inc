@@ -16,6 +16,8 @@ import { carga, hazPanel, arrastra } from './panel.js';
 
 const $ = s => document.querySelector(s), raiz = $('#juego'), DT = 1 / 120;
 carga();
+// los rótulos se pintan en lienzos: hay que tener la letra cargada antes
+try { await Promise.race([document.fonts.load('italic 700 50px "Barlow Condensed"', 'SPLASH JET'), new Promise(f => setTimeout(f, 2500))]); } catch {}
 const r = new THREE.WebGLRenderer({ canvas: $('#v'), antialias: true, powerPreference: 'high-performance' });
 r.toneMapping = THREE.ACESFilmicToneMapping; r.toneMappingExposure = .9; r.info.autoReset = false;
 const escena = new THREE.Scene(), cam = new THREE.PerspectiveCamera(62, 2, .25, 2400);

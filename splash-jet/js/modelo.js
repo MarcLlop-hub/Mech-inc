@@ -32,7 +32,7 @@ function geos() {
   const col = new THREE.CylinderGeometry(.06, .09, .3, 10); col.translate(0, -.1, 0); const bar = new THREE.CylinderGeometry(.026, .026, .5, 8); bar.rotateZ(Math.PI / 2); const pu = [-1, 1].map(s => { const g = new THREE.CylinderGeometry(.036, .036, .17, 8); g.rotateZ(Math.PI / 2); g.translate(s * .32, 0, 0); return pinta(g, 0x0c0e10); }), pad = new THREE.BoxGeometry(.2, .1, .14);
   gMan = junta([pinta(col, COL.gris), pinta(bar, 0x59636b), ...pu, pinta(pad, COL.coral)]);
 }
-const rotulo = (() => { let t; return () => { if (t) return t; const c = document.createElement('canvas'); c.width = 300; c.height = 64; const k = c.getContext('2d'); k.font = 'italic 700 52px "Barlow Condensed", Impact, sans-serif'; k.fillStyle = '#0c3f55'; k.textBaseline = 'middle'; k.textAlign = 'center'; k.fillText('LEVANTE 900', 150, 34); t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t; }; })();
+const rotulo = (() => { let t; return () => { if (t) return t; const c = document.createElement('canvas'); c.width = 300; c.height = 64; const k = c.getContext('2d'); k.font = 'italic 700 52px "Barlow Condensed", Impact, sans-serif'; k.fillStyle = '#0c3f55'; k.textBaseline = 'middle'; k.textAlign = 'center'; k.fillText('LEVANTE 900', 150, 34, 276); t = new THREE.CanvasTexture(c); t.colorSpace = THREE.SRGBColorSpace; t.anisotropy = 4; return t; }; })();
 
 // articulaciones de cada pose: pelvis, cuello, manos (null = manillar), pies
 const MD = [-.34, 1.12, .34], MI = [.34, 1.12, .34];
