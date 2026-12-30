@@ -1,11 +1,11 @@
-# Rompeolas
+# Jet Rush
 
 Carreras de motos de agua para móvil (Three.js). Fase 1: prototipo de conducción, contrarreloj en Cala Bruma.
 
 - Jugar en local: `python3 -m http.server` en esta carpeta y abrir `index.html`.
 - Pruebas de física sin gráficos: `node pruebas/sim.mjs` (`--fantasma` regenera el fantasma de la casa, `-v` detalla choques).
 - Pruebas en navegador (Playwright): `node pruebas/controles.mjs /tmp`, `node pruebas/contrarreloj.mjs /tmp`, capturas con `node pruebas/ver.mjs /tmp`.
-- Un solo archivo: `node construye.mjs` crea `dist/rompeolas.html`.
+- Un solo archivo: `node construye.mjs` crea `dist/jet-rush.html`.
 
 | Archivo | Qué hace |
 |---|---|
