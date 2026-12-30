@@ -241,7 +241,7 @@ export function haceEscena(escena, U) {
   }
   { // arco de salida hinchable
     const [c, k] = lienzo(1024, 128); k.fillStyle = '#0b2b3a'; k.fillRect(0, 0, 1024, 128); for (let i = 0; i < 64; i++) for (let j = 0; j < 2; j++) if ((i + j) % 2) { k.fillStyle = '#f6f3ea'; k.fillRect(i * 16, j * 12, 16, 12); k.fillRect(i * 16, 104 + j * 12, 16, 12); }
-    k.fillStyle = '#ff5a2b'; k.font = 'italic 700 76px "Barlow Condensed", Impact, sans-serif'; k.textAlign = 'center'; k.textBaseline = 'middle'; k.fillText('JET RUSH', 512, 67); k.fillStyle = '#f6f3ea'; k.font = '700 40px "Barlow Condensed", sans-serif'; k.fillText('CALA BRUMA', 150, 67); k.fillText('SALIDA · META', 880, 67);
+    k.fillStyle = '#ff5a2b'; k.font = 'italic 700 76px "Barlow Condensed", Impact, sans-serif'; k.textAlign = 'center'; k.textBaseline = 'middle'; k.fillText('SPLASH JET', 512, 67); k.fillStyle = '#f6f3ea'; k.font = '700 40px "Barlow Condensed", sans-serif'; k.fillText('CALA BRUMA', 150, 67); k.fillText('SALIDA · META', 880, 67);
     const tx = new THREE.CanvasTexture(c); tx.colorSpace = THREE.SRGBColorSpace; tx.anisotropy = 8; const G = new THREE.Group(), n = std(0xff5a2b, { roughness: .35 }), o = std(0xf6f3ea, { roughness: .4 });
     for (const s of [-1, 1]) for (let i = 0; i < 4; i++) { const m = new THREE.Mesh(new THREE.CylinderGeometry(1.15 - i * .06, 1.25 - i * .06, 2.7, 16), i % 2 ? o : n); m.position.set(s * 13, i * 2.6 + .2, 0); G.add(m); }
     const v = new THREE.Mesh(new THREE.CapsuleGeometry(1.05, 24, 6, 16), n); v.rotation.z = Math.PI / 2; v.position.y = 10.6; G.add(v);

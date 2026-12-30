@@ -1,6 +1,6 @@
 // Panel para tocar física y olas mientras se juega.
 import { A, INICIAL, GRUPOS, MARES } from './ajustes.js';
-const CL = 'jetrush.ajustes.v1';
+const CL = 'splashjet.ajustes.v1';
 export function carga() { try { const g = JSON.parse(localStorage.getItem(CL)); for (const k in g) if (k in INICIAL && Number.isFinite(g[k])) A[k] = g[k]; } catch {} }
 const guarda = () => { const d = {}; for (const k in A) if (A[k] !== INICIAL[k]) d[k] = A[k]; try { localStorage.setItem(CL, JSON.stringify(d)); } catch {} return d; };
 
